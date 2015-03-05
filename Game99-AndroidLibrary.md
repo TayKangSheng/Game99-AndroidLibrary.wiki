@@ -13,7 +13,7 @@ The framework for the game is from http://www.kilobolt.com/unit-4-android-game-d
 
 **File Packages**  
 1. com.init.framework: This package contains all basic interfaces that is assumed to be needed to be taken care of for a fully functional game.  
-2. com.init.framework.implementation: This package contains all implementation of interfaces from com.init.framework.
+2. com.init.framework.implementation: This package contains all implementation of interfaces from com.init.framework.  
 3. com.init.framework.Game99_AndroidLibrary: This package contains all user implementations for the game.
 
 **High level Game Life cycle**  
