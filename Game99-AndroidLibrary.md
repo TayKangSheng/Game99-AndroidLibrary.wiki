@@ -31,9 +31,9 @@ The framework for the game is from http://www.kilobolt.com/unit-4-android-game-d
 || General java methods. Constructor, generic methods etc.  
 
 **Naming Conventions**  
-1. Screen Classes: Screen(_Alphabet_)_ScreenName_  
-|| Alphabet is the count of which screen comes after another. Assuming there is a life cycle for all screens in the package.  
-|| ScreenName is the name assigned to the screen to differentiate between different screens.  
+1. Screen Classes: Screen(AlphabeT)\_ScreenNamE  
+|| AlphabeT is the count of which screen comes after another. Assuming there is a life cycle for all screens in the package.  
+|| ScreenNamE is the name assigned to the screen to differentiate between different screens.  
 2. Object Classes: Object_*ObjectName*  
 || ObjectName: Name of the object.  
 
