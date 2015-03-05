@@ -20,11 +20,22 @@ The framework for the game is from http://www.kilobolt.com/unit-4-android-game-d
 1. Entire game runs on only one Activity. Main Activity is set to NNGame.java.  
 2. NNGame.java extends AndroidGames which calls the onCreate() method for the Android Activity. The onCreate() method initializes all framework implementation, defines all basic information such as screen dimensions. NNGame calls and sets the current screen to the first Game Screen.  
 3. Screen rendering will be done by AndroidFastRenderView.java hence we do not need to concern ourselves with content rendering details.  
-4. AndroidFastRenderView will repeatedly call the updated and paint method of the current screen.  
+4. AndroidFastRenderView will repeatedly call the updated and paint method of the current screen. Change screen when needed using setScreen(*ScreenName*).    
+
+**Java Classes**  
+1. Assets Class  
+|| This class contains declaration ONLY of all assets (image files, sounds) that the application is going to use.  
+2. Screen Classes  
+|| Important methods in the screen class is update and paint. Both methods will be repeatedly called every time content is rendered.  
+3. Objects Classes  
+|| General java methods. Constructor, generic methods etc.  
 
 **Naming Conventions**  
-Screen Classes: Screen(*Alphabet*)_*ScreenName*  
-|| Alphabets is the count of which screen comes after another. Assuming there is a life cycle for all screens in the package.  
+1. Screen Classes: Screen(_Alphabet_)_ScreenName_  
+|| Alphabet is the count of which screen comes after another. Assuming there is a life cycle for all screens in the package.  
 || ScreenName is the name assigned to the screen to differentiate between different screens.  
-Object Classes: Object_*ObjectName*  
+2. Object Classes: Object_*ObjectName*  
 || ObjectName: Name of the object.  
+
+
+
