@@ -1,14 +1,14 @@
 ####Understanding JavaScript
 *Inheritance and prototype chain* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
-<br>*tutorial* http://ejohn.org/apps/learn/
-<br>*Closure* http://www.wikiwand.com/en/Closure_(computer_programming)
-<br>*Custom Events* http://www.nczonline.net/blog/2010/03/09/custom-events-in-javascript/
-<br>*Duck Typing* http://stackoverflow.com/questions/3379529/duck-typing-in-javascript
-<br>*When to use Async* http://stackoverflow.com/questions/2035645/when-is-javascript-synchronous
-<br>*Quora* http://www.quora.com/What-are-the-most-important-JavaScript-concepts-to-know-for-a-job-interview<br>
+<br><a href='http://ejohn.org/apps/learn/'>*tutorial*</a>
+<br><a href='http://www.wikiwand.com/en/Closure_(computer_programming)'>*How closure works*</a>
+<br><a href='http://www.nczonline.net/blog/2010/03/09/custom-events-in-javascript/'>*Custom Events*</a>
+<br><a href='http://stackoverflow.com/questions/3379529/duck-typing-in-javascript'>*StackOverflow on Duck Type*</a>
+<br><a href='http://stackoverflow.com/questions/2035645/when-is-javascript-synchronous'>*When to use Async*</a>
+<br><a href='http://www.quora.com/What-are-the-most-important-JavaScript-concepts-to-know-for-a-job-interview'>*Quora elite on important js concepts* </a><br>
 
 ####Learning Node
-<br><a href='http://nodeschool.io'>nodeschool</a>
+<a href='http://nodeschool.io'>*nodeschool*</a>
 <br><a href='http://howtonode.org/control-flow'>*control flow*</a>
 
 ####Node reading material
