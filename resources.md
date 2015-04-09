@@ -1,5 +1,6 @@
 ####Understanding JavaScript
 *Inheritance and prototype chain* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+<br>*tutorial* http://ejohn.org/apps/learn/
 <br>*Closure* http://www.wikiwand.com/en/Closure_(computer_programming)
 <br>*Custom Events* http://www.nczonline.net/blog/2010/03/09/custom-events-in-javascript/
 <br>*Duck Typing* http://stackoverflow.com/questions/3379529/duck-typing-in-javascript
@@ -19,4 +20,3 @@ http://nodeschool.io <br>
 http://alignedleft.com/tutorials (Scott Murray)
 <br>https://leanpub.com/D3-Tips-and-Tricks/read (tips and tricks)
 <br>http://prajitr.github.io/d3-source-walkthrough-pt1/ (source code walk-through)
-
