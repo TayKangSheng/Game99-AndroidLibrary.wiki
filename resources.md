@@ -1,5 +1,6 @@
+~zk<br>
 ####Understanding JavaScript
-*Inheritance and prototype chain* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+<a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain'>*Inheritance and prototype chain*</a>
 <br><a href='http://ejohn.org/apps/learn/'>*tutorial*</a>
 <br><a href='http://www.wikiwand.com/en/Closure_(computer_programming)'>*How closure works*</a>
 <br><a href='http://www.nczonline.net/blog/2010/03/09/custom-events-in-javascript/'>*Custom Events*</a>
@@ -8,11 +9,11 @@
 <br><a href='http://www.quora.com/What-are-the-most-important-JavaScript-concepts-to-know-for-a-job-interview'>*Quora elite on important js concepts* </a><br>
 
 ####Learning Node
+this blog <a href="http://howtonode.org">*How to node*</a>
+and this blog <a href='http://blog.mixu.net'>*Mixu's blog*</a><br>
 <a href='http://nodeschool.io'>*nodeschool*</a>
 <br><a href='http://howtonode.org/control-flow'>*control flow*</a>
-
-####Node reading material
-<a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Asynchronous Design*</a> 
+<br><a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Asynchronous Design*</a> 
 <br><a href='http://docs.nodejitsu.com/articles/getting-started/what-is-require'>*what is require* </a>
 <br><a href='http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/'>*Understanding Event Loop*</a>
 <br><a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Async Design* </a>
