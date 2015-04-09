@@ -10,10 +10,10 @@
 http://nodeschool.io <br>
 
 ####Node reading material
-**Asynchronous Design** http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/
-<br>**what is require** http://docs.nodejitsu.com/articles/getting-started/what-is-require
-<br>**Understanding Event Loop** http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/
-<br>**Async Design** http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/<br>
+*Asynchronous Design* http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/
+<br>*what is require* http://docs.nodejitsu.com/articles/getting-started/what-is-require
+<br>*Understanding Event Loop* http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/
+<br>*Async Design* http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/<br>
 
 ####Learning D3.js
 http://alignedleft.com/tutorials (Scott Murray)
