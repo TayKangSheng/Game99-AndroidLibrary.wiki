@@ -8,15 +8,16 @@
 <br>*Quora* http://www.quora.com/What-are-the-most-important-JavaScript-concepts-to-know-for-a-job-interview<br>
 
 ####Learning Node
-http://nodeschool.io <br>
+<br><a href='http://nodeschool.io'>nodeschool</a>
+<br><a href='http://howtonode.org/control-flow'>*control flow*</a>
 
 ####Node reading material
-*Asynchronous Design* http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/
-<br>*what is require* http://docs.nodejitsu.com/articles/getting-started/what-is-require
-<br>*Understanding Event Loop* http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/
-<br>*Async Design* http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/<br>
+<a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Asynchronous Design*</a> 
+<br><a href='http://docs.nodejitsu.com/articles/getting-started/what-is-require'>*what is require* </a>
+<br><a href='http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/'>*Understanding Event Loop*</a>
+<br><a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Async Design* </a>
 
 ####Learning D3.js
-http://alignedleft.com/tutorials (Scott Murray)
-<br>https://leanpub.com/D3-Tips-and-Tricks/read (tips and tricks)
-<br>http://prajitr.github.io/d3-source-walkthrough-pt1/ (source code walk-through)
+<a href='http://alignedleft.com/tutorials'>*Scott Murray*</a>
+<br><a href='https://leanpub.com/D3-Tips-and-Tricks/read'>*tips and tricks*</a>
+<br><a href='http://prajitr.github.io/d3-source-walkthrough-pt1/'>*source code walk-through*</a>
