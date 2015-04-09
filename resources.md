@@ -16,7 +16,6 @@ and this blog <a href='http://blog.mixu.net'>*Mixu's blog*</a><br>
 <br><a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Asynchronous Design*</a> 
 <br><a href='http://docs.nodejitsu.com/articles/getting-started/what-is-require'>*what is require* </a>
 <br><a href='http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/'>*Understanding Event Loop*</a>
-<br><a href='http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/'>*Async Design* </a>
 
 ####Learning D3.js
 <a href='http://alignedleft.com/tutorials'>*Scott Murray*</a>
