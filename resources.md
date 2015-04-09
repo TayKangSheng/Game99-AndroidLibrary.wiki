@@ -1,4 +1,4 @@
-~zk<br>
+By zk<br>
 ####Understanding JavaScript
 <a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain'>*Inheritance and prototype chain*</a>
 <br><a href='http://ejohn.org/apps/learn/'>*tutorial*</a>
