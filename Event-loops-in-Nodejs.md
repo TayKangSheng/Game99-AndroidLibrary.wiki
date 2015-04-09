@@ -1,4 +1,5 @@
-Nodejs is single-threaded and event-based. 
+By zk
+<br>Nodejs is single-threaded and event-based. 
 <br> Javascript Runtime only keeps one thread for you:
 <br> if you call sleep, the server will stop.
 <br> However everything in the background runs in parallel
